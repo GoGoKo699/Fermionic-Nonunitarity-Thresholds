@@ -1,0 +1,16 @@
+{
+  "README.md": [
+    "Run the transformation"
+  ],
+  "science/implementation.md": [
+    "An explicit Gaussian success operator",
+    "Logical resources per attempt",
+    "Deterministic polar-unitary compilation"
+  ],
+  "science/gaussian_approximation.md": [
+    "The uniform pure-Slater bound"
+  ],
+  "learning/WORKED_EXAMPLE.md": [
+    "2. Build the physical accepted branch"
+  ]
+}
