@@ -38,6 +38,14 @@ At $`g_N=\beta/N`$, single-particle conditioning stays bounded. The many-particl
 
 For unrestricted correlated inputs, the finite dynamics estimate gives $`\log\kappa(K)=\Theta(gN^2)`$ when the explicit remainder is negligible. Fixed-error heralding has order $`\exp[-\Theta(gN^2)]`$ when that exponent diverges. The finite statement, including $`g=0`$, appears in [dynamics](science/dynamics.md); it is not a claim of a positive exponent below the error scale.
 
+## Run the transformation
+
+1. **Compile the known chain.** Form the one-particle propagator from the supplied chain and time. Compute a [backward-accurate singular-value decomposition](science/implementation.md#backward-accurate-svd-is-sufficient), and factor the needed orbital unitaries into adjacent-mode Givens rotations and phases. The quantum input is one unknown occupation-encoded specimen in the fixed-particle-number sector.
+2. **For an arbitrary input, use the heralded filter.** Apply the adjoint of the right singular-vector unitary on the orbital modes. For each singular value at most one, couple its mode to an empty helper with beam-splitter survival amplitude equal to the singular value. For each singular value above one, use an occupied helper and the reciprocal amplitude. Measure the helper occupations. Accept only when every helper retains its initial occupation, then apply the left singular-vector unitary on the orbital modes and return the conditional state. A rejected attempt can consume the specimen.
+3. **For the deterministic pure-Slater approximation, use the polar unitary.** When the [pure-Slater error bound](science/gaussian_approximation.md#the-uniform-pure-slater-bound) meets the target with compilation error included, compile the product of the left orbital unitary and the adjoint of the right orbital unitary. Apply those orbital rotations and return the state on every run. The uniform guarantee requires a pure number-conserving Slater input.
+
+The [implementation account](science/implementation.md#logical-resources-per-attempt) charges classical precomputation, finite-precision gates and, for the heralded route, helper preparation and measurement on every attempt. Retrying the same unknown input requires a fresh identical specimen. The [four-mode example](learning/WORKED_EXAMPLE.md) gives the accepted state and probability.
+
 ## Read the science
 
 | Question | Authoritative account |
