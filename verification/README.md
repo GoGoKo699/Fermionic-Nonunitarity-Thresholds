@@ -35,3 +35,7 @@ The [dynamics](../science/dynamics.md), [heralding](../science/heralding.md), [G
 The sampled covariant seeds do not optimize every possible inconclusive discriminator. Their purpose is to test the finite inequalities and the hard-family construction against independently computed matrices. The script also does not model an experiment with an irreplaceable unknown input, calculate laboratory runtime, or treat a Gaussian classical state description as available to the unknown-input processor.
 
 Double precision is adequate for these modest, explicitly bounded conditioning regimes. The script does not use large fixed-positive-asymmetry chains whose exponentially ill-conditioned matrices would make ordinary floating-point results unreliable.
+
+## A bias sweep fixes the intermediate Slater success exponent
+
+From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.

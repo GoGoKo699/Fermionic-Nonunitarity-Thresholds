@@ -555,3 +555,8 @@ Explain the lower factor $`\max\{1,e^{B_N(g)}-2\eta_N\}`$, reciprocal pairing, a
 
 **Source pointers:** [Watrous Chapters 2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) and [3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf); [Science route](../science/README.md); [Interpretation](../science/interpretation.md); [Related work](../references/RELATED_WORK.md), “Scope of the contribution and comparison.”
 
+## Apply the final milestone
+
+**Compare the exponents.** Set g = N⁻⁵ᐟ⁴. A single sign test yields negative log success of order at least N¹ᐟ². Why can sweeping the orbital bias strengthen this? Each step gains order g²N³ in the logarithm and there are order 1/(gN) steps, giving order N³ᐟ⁴. Explain why a separate filter optimized at each bias would defeat that argument.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)

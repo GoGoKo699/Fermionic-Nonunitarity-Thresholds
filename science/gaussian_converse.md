@@ -388,3 +388,6 @@ The Slater hard family is prepared by rotations in disjoint singular-mode pairs 
 
 Product binary Helstrom discrimination, geometrically uniform orbit symmetrization, and discrimination with inconclusive outcomes are prior machinery. Chefles–Barnett and Chefles–Jozsa–Winter supply the probabilistic-transformation framework; Nakahira–Usuda–Kato analyze geometrically uniform discrimination with fixed inconclusive rates. The present application combines those tools with the chain's finite-time singular-mode supply and the input-promise comparison. It is not a new general theory of state discrimination.
 
+## Intermediate biases
+
+The [continuous bias argument](extension.md) uses the same singular pairs to obtain a matching exponent when gN vanishes and gN√N diverges. The argument leaves the sharp crossover function undetermined.

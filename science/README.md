@@ -13,3 +13,7 @@ Start with one physical question: an unknown quantum specimen is already present
 The [related-work comparison](../references/RELATED_WORK.md) separates the contribution from earlier skin-effect conditioning, nonunitary circuits and discrimination tools. The [verification guide](../verification/README.md) documents finite scientific checks and their reproducibility limits.
 
 Each theorem has one authoritative proof above. The central example is $`g_N=N^{-7/4}`$: deterministic trace error tends to zero on every unknown pure Slater, while fixed-error processing valid on all correlated fixed-number inputs has worst success at most $`\exp[-cN^{1/4}]`$ at the same prescribed time.
+
+## A bias sweep fixes the intermediate Slater success exponent
+
+In the window N⁻³ᐟ² ≪ g ≪ N⁻¹ the [optimal worst-input success on unknown Slater determinants](extension.md) is exp(−Θ(gN²)) at fixed conditional error. The converse uses a continuous family of occupied-orbital biases and phases. A single binary discrimination test gives a weaker exponent in this window.
