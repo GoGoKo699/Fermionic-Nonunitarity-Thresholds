@@ -27,3 +27,10 @@ Essential distinctions:
 - Large eigenvector conditioning and the fermionic SVD compiler are inherited. The propagator and fixed-error promise boundary are the scientific addition.
 - The full intermediate Slater probability frontier is open; a matched nonvanishing-success SCALE is not that entire curve.
 - Inverse success presupposes a repeatable source. A known state description, extra copies, coherent preparation access and selected-observable output change the task.
+
+## A bias sweep fixes the intermediate Slater success exponent
+
+In the window N⁻³ᐟ² ≪ g ≪ N⁻¹ the [optimal worst-input success on unknown Slater determinants](science/extension.md) is exp(−Θ(gN²)) at fixed conditional error. The converse uses a continuous family of occupied-orbital biases and phases. A single binary discrimination test gives a weaker exponent in this window.
+- Derivation and limits — science/extension.md
+- Worked exercise — learning/MILESTONES.md
+- Numerical checks — verification/check_extension.py

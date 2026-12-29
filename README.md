@@ -4,6 +4,12 @@
 
 The model is a known, uniform, open Hatano–Nelson chain with $`N`$ modes, bounded asymmetric hopping and a fixed particle density. The requested evolution is at one explicit time proportional to $`N`$. One unknown specimen is supplied; no occupied-orbital description, extra copies or preparation oracle is given. All converses allow arbitrary quantum processing.
 
+## A bias sweep fixes the intermediate Slater success exponent
+
+In the window N⁻³ᐟ² ≪ g ≪ N⁻¹ the [optimal worst-input success on unknown Slater determinants](science/extension.md) is exp(−Θ(gN²)) at fixed conditional error. The converse uses a continuous family of occupied-orbital biases and phases. A single binary discrimination test gives a weaker exponent in this window.
+
+[Worked exercise](learning/MILESTONES.md) · [Finite check](verification/check_extension.py)
+
 ## One transformation, two input promises
 
 Set the hopping asymmetry to $`g_N=N^{-7/4}`$. At the same chain size, filling and prescribed time:
@@ -25,7 +31,7 @@ g_N\asymp N^{-3/2}\quad\text{for unknown pure Slaters},
 g_N\asymp N^{-2}\quad\text{for arbitrary correlated pure inputs}.
 ```
 
-These are matched orders with accuracy- and success-dependent constants, rather than sharp crossover coefficients. The full intermediate Slater success-probability curve remains open.
+These are matched orders with accuracy- and success-dependent constants, rather than sharp crossover coefficients. The [intermediate exponent](science/extension.md) is determined up to constant factors. The sharp coefficient and crossover curve remain open.
 
 A Slater promise does not make stronger filtering easy:
 
